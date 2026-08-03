@@ -1,0 +1,51 @@
+# ADR-0001 - Adopción de Git para el control de versiones 
+
+## Estado 
+
+Propuesto 
+
+## Fecha 
+
+03/08/2026 
+
+## Contexto 
+
+La Arquitectura Empresarial necesita una forma de controlar los cambios realizados sobre documentos técnicos como ADR, diagramas, estándares, lineamientos y demás activos de arquitectura. 
+
+Actualmente los documentos son administrados mediante múltiples versiones distribuidas entre diferentes usuarios, lo que dificulta conocer cuál es la versión vigente, realizar seguimiento a los cambios y mantener la trazabilidad de las decisiones de arquitectura. 
+
+Se requiere una herramienta que permita gestionar el historial de modificaciones, facilitar el trabajo colaborativo y garantizar la integridad de la información. 
+
+## Decisión 
+
+Se adopta Git como sistema de control de versiones para administrar todos los activos de Arquitectura Empresarial. 
+
+Los repositorios serán alojados en GitHub, donde cada cambio deberá realizarse mediante commits documentados y, cuando aplique, utilizando ramas (branches) y Pull Requests para su revisión antes de integrarse a la rama principal. 
+
+Los Architecture Decision Records (ADR) serán almacenados en formato Markdown (.md) para facilitar su consulta, control de cambios y colaboración entre los miembros del equipo. 
+
+## Consecuencias 
+
+### Positivas 
+
+ - Se mantiene el historial completo de cambios.
+ - Es posible conocer quién realizó cada modificación y cuándo.
+ - Se facilita el trabajo colaborativo entre varios arquitectos.
+ - Se reducen los problemas derivados de múltiples versiones de un mismo documento.
+ - Se mejora la trazabilidad de las decisiones de arquitectura. 
+
+### Negativas
+
+ - El equipo deberá capacitarse en el uso de Git y GitHub.
+ - Será necesario definir buenas prácticas para ramas, commits y revisiones.
+ - Se incorpora un proceso de revisión antes de publicar cambios. 
+
+## Alternativas consideradas
+
+ - Almacenamiento en carpetas compartidas.
+ - Uso de SharePoint como repositorio documental.
+ - Control manual mediante numeración de versiones. 
+
+Estas alternativas fueron descartadas por ofrecer menor trazabilidad y control sobre los cambios. 
+
+### CURJCC - Participación en taller GitHub
